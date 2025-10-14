@@ -1,0 +1,9 @@
+package com.solid.o.good;
+
+public class AnotherGoodClient implements Client_I {
+
+    @Override
+    public void doSomething() {
+        System.out.println("AnotherGoodClient");
+    }
+}
