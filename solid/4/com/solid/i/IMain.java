@@ -15,7 +15,7 @@ import com.solid.i.good.GoodComplexInvoicePrinter;
 public class IMain {
 
 	public static void main(String[] args) {
-		testBadI();
+		//testBadI();
 		testGoodI();
 	}
 

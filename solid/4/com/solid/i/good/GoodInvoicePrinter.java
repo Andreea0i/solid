@@ -6,7 +6,7 @@ public class GoodInvoicePrinter implements GoodInvoicePrinter_I {
 
     @Override
     public void print(Invoice invoice){
-        System.out.println("Simple invoice: " + invoice);
+        System.out.println("Printing good invoice: " + invoice);
     }
 
 }

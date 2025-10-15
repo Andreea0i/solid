@@ -5,6 +5,6 @@ public class SomeOtherGoodInvoicePrinter implements SomeOtherGoodInvoicePrinter_
 
     @Override
     public void someOtherPrintMethod(Invoice invoice) {
-        System.out.println("Printing invoice: " + invoice);
+        System.out.println("Printing some other good invoice: " + invoice);
     }
 }

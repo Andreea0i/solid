@@ -6,6 +6,6 @@ public class GoodComplexInvoicePrinter implements GoodComplexInvoicePrinter_I{
 
     @Override
     public void printComplexInvoice(ComplexInvoice complexInvoice) {
-        System.out.println(complexInvoice);
+        System.out.println("Printing good complex inovice: " + complexInvoice);
     }
 }
