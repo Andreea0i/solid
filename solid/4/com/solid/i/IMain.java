@@ -9,6 +9,8 @@ import com.solid.i.good.GoodInvoicePrinter;
 import com.solid.i.good.GoodInvoicePrinter_I;
 import com.solid.i.good.SomeOtherGoodInvoicePrinter;
 import com.solid.i.good.SomeOtherGoodInvoicePrinter_I;
+import com.solid.i.good.GoodComplexInvoicePrinter_I;
+import com.solid.i.good.GoodComplexInvoicePrinter;
 
 public class IMain {
 
@@ -24,10 +26,10 @@ public class IMain {
 		BadInvoicePrinter_I badInvoicePrinter = new BadInvoicePrinter();
 		badInvoicePrinter.print(invoice);
 		badInvoicePrinter.printComplexInvoice(complexInvoice);
-		badInvoicePrinter.someOtherPrintMethod(invoice); //why should I be able to do this?
+		//badInvoicePrinter.someOtherPrintMethod(invoice); //why should I be able to do this?
 		
 		BadInvoicePrinter_I someOtherBadInvoicePrinter = new SomeOtherBadInvoicePrinter();
-		someOtherBadInvoicePrinter.print(invoice); //why should I be able to do this?
+		//someOtherBadInvoicePrinter.print(invoice); //why should I be able to do this?
 		someOtherBadInvoicePrinter.printComplexInvoice(complexInvoice); //why should I be able to do this?
 		someOtherBadInvoicePrinter.someOtherPrintMethod(invoice);
 	}
@@ -38,9 +40,13 @@ public class IMain {
 		
 		GoodInvoicePrinter_I goodInvoicePrinter = new GoodInvoicePrinter();
 		goodInvoicePrinter.print(invoice);
-		goodInvoicePrinter.printComplexInvoice(complexInvoice);
-		// goodInvoicePrinter.someOtherPrintMethod(invoice); // unavailable! great.
-		
+
+//		goodInvoicePrinter.printComplexInvoice(complexInvoice);
+//		goodInvoicePrinter.someOtherPrintMethod(invoice); // unavailable! great.
+//		//complexPrinter.printComplexInvoice(complexInvoice);
+
+		GoodComplexInvoicePrinter_I complexPrinter = new GoodComplexInvoicePrinter();
+		complexPrinter.printComplexInvoice(complexInvoice);
 		
 		SomeOtherGoodInvoicePrinter_I someOtherGoodInvoicePrinter = new SomeOtherGoodInvoicePrinter();
 		// other 2 methods are unavailable

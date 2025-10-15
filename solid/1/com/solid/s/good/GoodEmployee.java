@@ -37,6 +37,6 @@ public class GoodEmployee {
 
     @Override
     public String toString() {
-        return "I am a GoodEmployee";
+        return "I am a Good Employee";
     }
 }

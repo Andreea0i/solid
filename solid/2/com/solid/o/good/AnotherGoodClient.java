@@ -4,6 +4,6 @@ public class AnotherGoodClient implements Client_I {
 
     @Override
     public void doSomething() {
-        System.out.println("AnotherGoodClient");
+        System.out.println("Another good client");
     }
 }

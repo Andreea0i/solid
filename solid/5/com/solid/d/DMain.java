@@ -5,6 +5,7 @@ import com.solid.d.good.GoodPrintingService;
 import com.solid.d.good.HtmlInvoicePrinter;
 import com.solid.i.Invoice;
 import com.solid.i.good.GoodInvoicePrinter;
+//import com.solid.d.good.InvoicePrinter_I;
 
 public class DMain {
 
@@ -26,8 +27,7 @@ public class DMain {
     private static void testGoodD() {
         Invoice invoice = new Invoice(665);
 
-        GoodPrintingService goodPrintingService = new GoodPrintingService(
-                new GoodInvoicePrinter());
+        GoodPrintingService goodPrintingService = new GoodPrintingService(new GoodInvoicePrinter());
         goodPrintingService.print(invoice);
 
         goodPrintingService = new GoodPrintingService(new HtmlInvoicePrinter());
